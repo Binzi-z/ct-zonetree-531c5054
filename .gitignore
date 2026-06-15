@@ -1,0 +1,7 @@
+.vs
+.idea
+bin
+obj
+src/ZoneTree/Properties/PublishProfiles/FolderProfile.pubxml.user
+src/ZoneTree/docs/ZoneTree/api/
+src/ZoneTree.LZ4/Properties/PublishProfiles/FolderProfile.pubxml.user
